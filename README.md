@@ -29,7 +29,10 @@ Project Tracker (Google Sheet)
         |
         v
 checkTriggers()  — time-driven Apps Script trigger, runs every 5 minutes
-        |  detects Status == "Onboarding Complete" AND no survey sent yet
+        |  detects any of: Status == "Onboarding Complete", % Complete
+        |  in 40-50 range, or Status == "Handover Certificate Issued"
+        |  (whichever survey hasn't been sent yet for that stage)
+        |
         v
 Gmail (MailApp) — auto-sends a pre-filled Google Form link to the customer
         |
