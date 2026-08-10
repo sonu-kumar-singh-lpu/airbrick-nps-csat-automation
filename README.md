@@ -1,7 +1,6 @@
 # Airbrick Infra — Automated NPS & CSAT Measurement System
 
-A live, working prototype built for AirBrick Infra's Founder's Office Program
-Manager assignment: an automation that detects a project lifecycle stage
+A live, working prototype built as a Complete Automation Project; Its an automation that detects a project lifecycle stage
 change, dispatches a customer survey, scores the response, and escalates
 detractors — with zero manual steps once set up.
 
@@ -95,4 +94,4 @@ making it realistic for a startup to actually adopt, not just a technical
 demo.
 
 ---
-Built by Sonu Kumar Singh for AirBrick Infra's Program Manager assignment.
+Built by Sonu Kumar Singh.
